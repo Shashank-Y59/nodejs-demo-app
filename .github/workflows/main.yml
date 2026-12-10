@@ -7,7 +7,6 @@ on:
   pull_request:
     branches: 
       - main
-  workflow_dispatch: 
 
 # Principle of least privilege: restrict default GITHUB_TOKEN permissions
 permissions:
